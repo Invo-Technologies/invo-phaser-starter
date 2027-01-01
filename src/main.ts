@@ -33,4 +33,8 @@ const game = new Phaser.Game({
 const invo = installInvo(game);
 
 celebrateFirstSale(invo.economy, () => invo.ui);
+// Signing out of the shop also signs out of the game's own login (server/login.ts).
+invo.economy.on("session", (who) => {
+  if (!who) void fetch("/auth/logout", { method: "POST" }).catch(() => undefined);
+});
 

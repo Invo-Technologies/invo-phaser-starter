@@ -13,8 +13,8 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@invonetwork/phaser": "^1.0.0",
-    "@invonetwork/web-sdk": "^3.30.1",
+    "@invonetwork/phaser": "^2.0.0",
+    "@invonetwork/web-sdk": "^4.0.0",
     "pg": "^8.23.1",
     "phaser": "^4.2.1",
     "tsx": "^4.23.15"
